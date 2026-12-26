@@ -1,5 +1,6 @@
 # Reports and local output
 diablo-reports/
+*-Diablo-Log.md
 *.md.bak
 
 # Editor / OS

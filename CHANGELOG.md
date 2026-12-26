@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Aligned the README and banner with the BLACKARCH OPS repositories.
+- Clarified local scoping, report handling, and hardening limits.
+- Included the upstream MIT license and ignored local report filenames.
+
 ## 1.0.0 — Hardened fork
 
 - Hardened fork of AnLoMinus/Diablo.

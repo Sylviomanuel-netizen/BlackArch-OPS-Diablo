@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Aligned the README and banner with the BLACKARCH OPS repositories.
+- Matched the BLACKARCH OPS banner layout with detailed lab artwork and four boxed labels.
+- Added a boxed README overview, repository map, local architecture and reporting guides, and a synthetic report.
 - Clarified local scoping, report handling, and hardening limits.
 - Included the upstream MIT license and ignored local report filenames.
 

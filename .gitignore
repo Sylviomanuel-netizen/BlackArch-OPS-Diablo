@@ -1,0 +1,7 @@
+# Reports and local output
+diablo-reports/
+*.md.bak
+
+# Editor / OS
+.DS_Store
+Thumbs.db
